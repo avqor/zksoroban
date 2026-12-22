@@ -34,6 +34,8 @@ sense.
   shape losslessly; rejects an unrecognized version or a corrupted/
   truncated byte array with a typed error. See
   `docs/proof-format.md`'s "Storage/Transport Serialization" section (#33).
+- **circuits**: `commitment_equality` — proves two Poseidon commitments
+  with different nonces hide the same value.
 - **sdk**: `NetworkConfig` type (`{ rpcUrl, networkPassphrase, contractId }`)
   and `TESTNET`/`MAINNET`/`LOCAL` presets — see the "Changed" entry
   below and `docs/architecture.md`'s "Network Configuration" section (#40).

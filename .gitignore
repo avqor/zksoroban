@@ -26,5 +26,9 @@ circuits/threshold_2of3/build/
 circuits/threshold_2of3/setup/*.ptau
 circuits/threshold_2of3/setup/*_0000.zkey
 circuits/threshold_2of3/setup/*_final.zkey
+circuits/commitment_equality/build/
+circuits/commitment_equality/setup/*.ptau
+circuits/commitment_equality/setup/*_0000.zkey
+circuits/commitment_equality/setup/*_final.zkey
 soroban-zk.md
 BUILD_LOG.md
