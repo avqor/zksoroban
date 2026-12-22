@@ -224,6 +224,8 @@ For the byte-level encoding spec for proof calldata, see [docs/proof-format.md](
 
 For how `contracts/registry` supports multiple circuits, and why it's what this tutorial (and `demo/`) target instead of the older, single-circuit `contracts/verifier`, see [docs/architecture.md](./architecture.md#verifying-key-registry).
 
+Ready to build something? Continue with [Build a Private Allowlist](./tutorials/private-allowlist.md).
+
 ---
 
 ## Optional: Estimate a Transaction Fee

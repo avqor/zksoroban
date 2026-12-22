@@ -37,6 +37,8 @@ sense.
 - **sdk**: `NetworkConfig` type (`{ rpcUrl, networkPassphrase, contractId }`)
   and `TESTNET`/`MAINNET`/`LOCAL` presets — see the "Changed" entry
   below and `docs/architecture.md`'s "Network Configuration" section (#40).
+- **docs**: `docs/tutorials/private-allowlist.md`, building a members-only
+  gate with `merkle_inclusion` and `contracts/registry`.
 - **contracts+sdk**: per-proof replay protection on `contracts/verifier`
   — a `Nullifier(sha256(proof_a))` stored in persistent storage on every
   successful verification rejects a repeat of the exact same proof with
