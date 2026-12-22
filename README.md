@@ -124,6 +124,8 @@ Known gaps, tracked as open issues rather than left implicit:
 - `contracts/verifier` (the original single-circuit contract) is still live at
   `CBL6MAWJALQP25LYKUUOC34K464XPSF6BLKUW6MXZDEXEDXMQUSP7HNN`, but predates rate-limiting, caller auth, and expiry, and is no longer what `demo/` targets.
 
+To deploy your own copy of `contracts/verifier`, follow [docs/deployment.md](docs/deployment.md).
+
 ## Benchmarks
 
 Run `scripts/bench-verify.sh [N]` to submit N proofs against a Testnet

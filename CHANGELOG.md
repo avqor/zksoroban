@@ -46,6 +46,8 @@ sense.
   per-secret — see `docs/security.md`'s Guarantees and Non-Guarantees
   section for the exact scope. `verifyOnChain` maps the new contract
   error to `SorobanZkErrorCode.ALREADY_USED` (#11).
+- **docs**: `docs/deployment.md`, a runbook for deploying, testing and
+  recovering a `contracts/verifier` deployment.
 - **contracts**: timelocked verifying-key updates on `contracts/verifier`
   — `propose_vk_update`/`execute_vk_update` replace the old immediate
   `update_vk`, with a `vk_update_delay` (in ledgers, fixed at
