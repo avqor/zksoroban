@@ -14,6 +14,10 @@ circuits/poseidon_preimage/setup/*_final.zkey
 circuits/poseidon_preimage/setup/proof_real.json
 circuits/poseidon_preimage/setup/public_real.json
 circuits/poseidon_preimage/setup/verification_key_real.json
+circuits/age_verification/build/
+circuits/age_verification/setup/*.ptau
+circuits/age_verification/setup/*_0000.zkey
+circuits/age_verification/setup/*_final.zkey
 circuits/merkle_inclusion/build/
 circuits/merkle_inclusion/setup/*.ptau
 circuits/merkle_inclusion/setup/*_0000.zkey

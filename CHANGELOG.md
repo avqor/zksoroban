@@ -53,6 +53,8 @@ sense.
   `execute_vk_update` is permissionless once the delay elapses;
   `get_pending_vk_update()` exposes the pending change and its effective
   ledger to anyone watching (#46).
+- **circuits**: `age_verification` — proves a committed birthdate is at
+  least 18 years before a public date.
 - **testing**: CI regression check for `verify_proof`'s instruction cost
   (`contracts/verifier/tests/cost_regression.rs`) — fails if it exceeds
   `contracts/verifier/baseline-cost.json`'s baseline by more than 10%.
